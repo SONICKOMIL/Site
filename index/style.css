@@ -1,0 +1,424 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+/* NAV */
+
+.nav-bar {
+    width: 90%;
+    height: 226px;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    margin: 0 auto;
+}
+
+.informations {
+    display: grid;
+    grid-template-columns: 2fr 1fr 2fr 2fr 1fr;
+    align-items: center;
+    justify-items: center;
+    border-bottom: 1px solid black;
+    font-size: 12px;
+}
+
+.links {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    align-items: center;
+    justify-items: center;
+}
+
+.links a {
+    display: block;
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+.before {
+    margin-bottom: 18px;
+}
+
+.before::before {
+    content: ".";
+    font-size: 40px;
+    margin-right: 65px;
+}
+
+
+.call {
+    padding: 15px 30px;
+    background-color: #fff;
+    border: 1px solid #000;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+/* RECTANGLE */
+
+.rectangle {
+    background-image: url(/web-sites/images/Rectangle\ 4.png);
+    background-size: cover;
+    height: 556px;
+    width: 100%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    position: relative;
+    border-top: 1px solid #000;
+}
+
+.rectangle i {
+    position: absolute;
+    top: 30px;
+    left: 1100px;
+    font-size: 50px;
+    color: #fff;
+}
+
+.rectangle .text {
+    font-size: 50px;
+    width: 700px;
+    position: absolute;
+    top: 200px;
+    left: 100px;
+    color: #fff;
+    font-weight: 300;
+}
+
+.rectangle .text b {
+    font-weight: 500;
+}
+
+.rectangle .arrow {
+    position: absolute;
+    top: 400px;
+    left: 100px;
+}
+
+.rectangle .arrow button {
+    background: transparent;
+    border: none;
+}
+
+.rectangle .frame {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 1px solid #fff;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    position: absolute;
+    left: 1000px;
+    top: 400px;
+}
+
+.rectangle .frame button {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: #444;
+    color: #fff;
+    border: none;
+}
+
+/* FIRST */
+
+.first {
+    width: 100%;
+    height: 770px;
+    position: relative;
+    margin-top: 70px;
+}
+
+.first .text {
+    font-size: 45px;
+    position: absolute;
+    font-weight: 300;
+    left: 100px;
+    top: 50px;
+}
+
+.first .text b {
+    font-weight: 400;
+}
+
+.first .left {
+    width: 340px;
+    height: auto;
+    position: absolute;
+    left: 100px;
+    top: 300px;
+    z-index: -1;
+}
+
+.first .right {
+    width: 200px;
+    height: auto;
+    position: absolute;
+    left: 750px;
+    top: 300px;
+    z-index: -1;
+}
+
+.first .text-2 {
+    font-size: 45px;
+    position: absolute;
+    font-weight: 300;
+    left: 609px;
+    top: 620px;
+}
+
+.first .text-2 b {
+    font-weight: 400;
+}
+
+.first .line {
+    background-color: #000;
+    width: 1px;
+    height: 130px;
+    position: absolute;
+    left: 200px;
+    top: 640px;
+}
+
+.first .line2 {
+    background-color: #000;
+    width: 2px;
+    height: 470px;
+    position: absolute;
+    left: 750px;
+    top: 300px;
+}
+
+/* PRODUCTS */
+
+.products {
+    width: 100%;
+    height: auto;
+}
+
+.products img {
+    width: 100%;
+    height: auto;
+}
+
+.products .text {
+    width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.products .text h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 400;
+    font-size: 50px;
+    text-align: center;
+}
+
+.products .text p {
+    margin-top: 20px;
+}
+
+/* REVIEWS */
+
+.reviews {
+    width: 100%;
+    height: 800px;
+    background: url(/web-sites/images/Rectangle\ 33.jpg) no-repeat;
+    background-size: cover;
+    position: relative;
+    color: #fff;
+    margin-top: 30px;
+}
+
+.reviews h1 {
+    font-size: 80px;
+    position: absolute;
+    top: 50px;
+    left: 100px;
+}
+
+.reviews h1 span {
+    font-weight: 300;
+}
+
+.reviews h1 b {
+    font-weight: 400;
+}
+
+.reviews .text {
+    width: auto;
+    height: auto;
+    font-size: 20px;
+    position: absolute;
+    top: 300px;
+    left: 400px;
+    color: #bebebe;
+}
+
+.reviews .text p{
+    padding: 5px;
+}
+
+.reviews .name {
+    color: #9c9c9c;
+    position: absolute;
+    top: 240px;
+}
+
+.reviews .date {
+    color: #9c9c9c;
+    position: absolute;
+    top: 240px;
+    right: 0;
+}
+
+.reviews .arrow-left {
+    background-color: transparent;
+    border: none;
+    position: absolute;
+    top: 700px;
+    left: 50px;
+}
+
+.reviews .arrow-right {
+    background-color: transparent;
+    border: none;
+    position: absolute;
+    top: 700px;
+    right: 50px;
+}
+
+.reviews .slides {
+    position: absolute;
+    top: 706px;
+    left: 500px;
+    width: 400px;
+    height: 2px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 30px;
+    /* justify-items: center; */
+    /* align-items: center; */
+}
+
+/* .reviews .slides div {
+    color: green;
+} */
+
+
+.reviews .slides .first-slide {
+    background-color: #fff;
+}
+.reviews .slides .second-slide {
+    background-color: #9c9c9c;
+}
+.reviews .slides .third-slide {
+    background-color: #9c9c9c;
+}
+.reviews .slides .fourth-slide {
+    background-color: #9c9c9c;
+}
+
+/* PORTFOLIO */
+
+.portfolio {
+    width: 100%;
+    height: auto;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.portfolio .line {
+    width: 7px;
+    height: 237px;
+    background-color: #000;
+    position: absolute;
+    top: -150px;
+    left: 471px;
+}
+
+.portfolio .texts {
+    margin: 150px 0 40px 100px;
+}
+
+.portfolio .texts h1 {
+    font-size: 80px;
+    font-weight: 400;
+}
+
+.portfolio .texts p {
+    text-transform: initial;
+    font-size: 25px;
+    color: #555;
+}
+
+.portfolio .slides-button {
+    margin-left: 100px;
+}
+
+.portfolio .slides-button .personal-project {
+    display: inline-block;
+    margin-right: 30px;
+    font-weight: 600;
+    border-bottom: 2px solid black;
+    padding-bottom: 5px;
+
+}
+.portfolio .slides-button .public-project {
+    display: inline-block;
+
+}
+.portfolio .personal-project-info {
+    width: auto;
+    height: auto;
+    margin-left: 100px;
+    margin-right: 100px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    font-size: 20px;
+}
+
+.portfolio .personal-project-info div img {
+    width: 550px;
+    height: auto;
+}
+
+.portfolio .personal-project-info div .gray{
+    color: #9c9c9c;
+}
+
+.portfolio .personal-project-info div button {
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid black;
+    padding-bottom: 5px;
+}
+
+.portfolio .personal-project-info .first-info {
+    margin-bottom: 40px;
+}
+.portfolio .personal-project-info .second-info {
+    margin-bottom: 40px;
+}
+.portfolio .personal-project-info .thisr-info {
+}
+.portfolio .personal-project-info .fourth-info {
+}
